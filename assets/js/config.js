@@ -22,7 +22,11 @@ window.ARISE = {
         "Environmental Management Programme Reports (EMPr)",
         "Waste Management",
         "Environmental Compliance Reviews and Audits",
-        "GIS and Mapping"
+        "GIS and Mapping",
+        "Alien Invasive Control",
+        "Occupational Health and Safety (OHS) Compliance",
+        "Integrated Pest Management (IPM)",
+        "Landscape Installation & Maintenance"
       ],
       "student-accommodation": [
         "Accommodation availability",

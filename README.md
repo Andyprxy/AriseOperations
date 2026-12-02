@@ -1,6 +1,6 @@
 # Arise Operations and Projects
 
-Static corporate website for arise-op.co.za. The homepage introduces the company and links to four divisions. The consultancy page groups nine services under four navigable categories. All content is delivered as HTML with local images and shared styles.
+Static corporate website for arise-op.co.za. The homepage introduces the company and links to four divisions. The consultancy page groups thirteen services under five navigable categories. All content is delivered as HTML with local images and shared styles.
 
 ## Deploy to the existing GitHub Pages site
 
